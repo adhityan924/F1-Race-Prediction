@@ -1,8 +1,10 @@
 # F1 Prediction Machine Learning Project
-# Core Dependencies
+# Only requires FastF1 API (FREE F1 data) + standard ML libraries
+
+# F1 Data Source (The Only API You Need!)
+fastf1>=3.3.0                 # Official Formula 1 telemetry and timing data API (FREE!)
 
 # Data Science & Machine Learning
-fastf1>=3.3.0                 # Formula 1 telemetry and timing data API
 pandas>=2.0.0                 # Data manipulation and analysis
 numpy>=1.24.0                 # Numerical computing
 scikit-learn>=1.3.0           # Machine learning library
@@ -10,9 +12,6 @@ scikit-learn>=1.3.0           # Machine learning library
 # Visualization
 matplotlib>=3.7.0             # Plotting library
 seaborn>=0.12.0               # Statistical data visualization
-
-# Optional: Web API Integration (if you want to add weather features)
-# requests>=2.31.0            # HTTP library for API calls (uncomment if needed)
 
 # Development & Utilities
 jupyter>=1.0.0                # Jupyter notebook support (optional)

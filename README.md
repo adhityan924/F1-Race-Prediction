@@ -80,6 +80,7 @@ cd f1-prediction
 ```bash
 pip install -r requirements.txt
 ```
+*Note: Only uses the FREE FastF1 API - no API keys or paid services needed!*
 
 ### 3. Make Your First Prediction!
 ```bash
